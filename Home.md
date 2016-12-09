@@ -2,7 +2,7 @@ Welcome to the **Gift Garden** wiki!
 
 This wiki will track the progress of the production version of Gift Garden.
 
-# Major Milestones
+## Major Milestones
 * **Nov 21, 2016** - First deploy, V1.0
 * **Dec 8, 2016** - V1.0 beta test begins at TP
 
