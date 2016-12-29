@@ -7,11 +7,12 @@ thanks... yow, bill
 ### The Plan
 Here's the plan for Gift Garden going forward. It's a loop.
 
-`1. Release a beta version`
 
-`2. Get test feedback from users`
+`1. Code up bug fixes and improvements (registered as Issues here in github)`
 
-`3. Code up bug fixes and improvements (registered as Issues here in github)`
+`2. Release a beta version`
+
+`3. Get test feedback from users, creating new Issues`
 
 `4. Goto Step 1 unless users and I think we're done/usable`
 
