@@ -15,6 +15,7 @@ Here's the plan for Gift Garden going forward. It's a loop.
 
 `4. Goto Step 1 unless users and I think we're done/usable`
 
+
 I'm not worried about timeframe here. I'm working on getting a version of The Garden that is usable and outstanding. Here's another plan algorithm for you.
 
 `If Gift Garden meets this requirement, then we'll decide the next step(s) of getting more users. `
